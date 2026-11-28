@@ -15,7 +15,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Unzip Project
-        run: unzip -o DesiPlayer_EQ_Pro.zip
+        run: unzip -o DesiPlayer_EQ_Pro_Fixed.zip
 
       - name: Set up JDK 17
         uses: actions/setup-java@v4
