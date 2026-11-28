@@ -1,4 +1,4 @@
-name: Nkpix APK
+name: Build Desi Equalizer APK
 
 on:
   push:
