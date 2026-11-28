@@ -1,8 +1,10 @@
-name: Build Nkpix Hub APK
+name: Unzip and Build Nkpix Hub APK
 
 on:
   push:
-    branches: [ "main", "master" ]
+    branches:
+      - main
+      - master
   workflow_dispatch:
 
 jobs:
@@ -12,6 +14,9 @@ jobs:
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
+
+      - name: Unzip Project
+        run: unzip -o Nkpix_Hub_Fixed_APK_Ready.zip
 
       - name: Set up JDK 17
         uses: actions/setup-java@v4
