@@ -16,7 +16,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Unzip Project
-        run: unzip -o Nkpix_Hub_Fixed_APK_Ready.zip
+        run: unzip -o Nkpix_Hub_Pro_GitHub.zip
 
       - name: Set up JDK 17
         uses: actions/setup-java@v4
