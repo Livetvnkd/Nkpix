@@ -15,7 +15,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Unzip Project
-        run: unzip -o AllInOne_SOLID_MP3_BT_Remote.zip
+        run: unzip -o AllInOne_Remote_v3_Pro.zip
 
       - name: Set up JDK 17
         uses: actions/setup-java@v4
@@ -34,5 +34,5 @@ jobs:
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: DesiEqualizer-APK
+          name: Nkpix_Apk
           path: app/build/outputs/apk/debug/app-debug.apk
