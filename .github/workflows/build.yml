@@ -15,7 +15,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Unzip Project
-        run: unzip -o DesiFreedomKeyboard_v4.zip
+        run: unzip -o AllInOne_SOLID_MP3_BT_Remote.zip
 
       - name: Set up JDK 17
         uses: actions/setup-java@v4
