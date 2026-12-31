@@ -15,7 +15,7 @@ jobs:
       - name: Unzip Project if needed
         run: |
           if [ -f DesiX_Toolkit.zip ]; then
-            unzip -o DesiX_Toolkit_v4.zip
+            unzip -o EdgeX_Radar_v2.zip
           fi
 
       - name: Set up JDK 17
